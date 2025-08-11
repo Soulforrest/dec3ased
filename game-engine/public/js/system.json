@@ -1,0 +1,40 @@
+{
+    "system": {
+        "command": "initialise",
+        "dev": true,
+        "managers": {
+            "config" : {
+                "ResourceManager": 1,
+                "CameraManager": 0,
+                "GridManager": 1,
+                "InputManager": 1,
+                "GameObjectManager": 1,
+                "PlayerManager": 1,
+                "SceneManager": 1,
+                "SpriteManager": 1,
+                "QuestManager": 1,
+                "CharacterManager": 1,
+                "DialogueManager": 1,
+                "ObstacleManager": 1,
+                "ItemManager": 1,
+                "InventoryManager": 1,
+                "UiManager": 0
+            },
+            "main" : "gameManager"
+        },
+        "tileSizes": {
+            "small": 16,
+            "medium": 16,
+            "large": 16,
+            "xlarge": 16
+        },
+        "plain": "2d",
+        "screenSizes": "small|medium|large|xlarge",
+        "breakPoints": {
+            "small": 760,
+            "medium": 1024,
+            "large": 1280,
+            "xlarge": 1600
+        }
+    }
+}
